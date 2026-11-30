@@ -139,8 +139,8 @@ CARDS = [
     },
     {
         "region": "latam", "place": "Quito", "field": "Election", "tier": "REPORTED", "tag": "PARTIAL COUNT",
-        "head": "Ecuador votes for mayors; Quito's Muñoz re-elected",
-        "body": "39.9%|for Pabel Muñoz in the partial count on Sunday night.",
+        "head": "Ecuador votes for mayors; Quito's mayor leads count",
+        "body": "39.9%|for incumbent Muñoz in Sunday night's partial count.",
         "src": "22:00 UTC polls close · CNE partial count",
         "scene": "ecuador", "pin": (-78.5, -0.2, -12, 3), "pinname": "Quito",
     },
