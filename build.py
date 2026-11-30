@@ -26,7 +26,7 @@ TIER_COLOUR = {"OFFICIAL": "#0f5c7a", "CONFIRMED": "#1e7a3c", "REPORTED": "#b46a
 # page grid, in pixels from the top
 LEAD_TOP, LEAD_H = 168, 156
 GRID_TOP, CARD_W, CARD_H, CARD_GAP = 328, 248, 140, 4
-ALSO_TOP, ALSO_ROWS, ALSO_ROW_H = 758, 13, 14.6
+ALSO_TOP, ALSO_ROWS, ALSO_ROW_H = 758, 12, 15.8
 
 CSS = """
 :root{--ink:#16130e;--paper:#f5f0e3;--card:#fffdf7;--rule:#c9bd9c;--red:#a01d1d;--gold:#f0c24a;--grey:#665f50}
@@ -98,8 +98,9 @@ body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Helve
  letter-spacing:.6px;line-height:15px;white-space:nowrap}
 #alsoh span{color:var(--grey);font-weight:400;letter-spacing:0;margin-left:8px}
 .col{position:absolute;top:%(col_top)dpx;overflow:hidden}
-.a{height:%(row_h)spx;line-height:%(row_h)spx;font-size:10.6px;white-space:nowrap;overflow:hidden}
-.a i{font-style:normal;color:var(--red);font-weight:700;font-size:10px;display:inline-block;width:17px}
+.a{height:%(row_h)spx;line-height:%(row_h)spx;font-size:11.4px;white-space:nowrap;overflow:hidden;letter-spacing:-.1px}
+.a i{font-style:normal;color:var(--red);font-weight:700;font-size:10.6px;display:inline-block;width:18px;vertical-align:top}
+.a em,.a b{vertical-align:top}
 .a .tier{display:inline-block;vertical-align:1px;line-height:10px;font-size:7px;padding:0 3px;margin:0 2px}
 .a em{font-style:normal;color:var(--grey);font-size:8.8px;margin-left:3px}
 #dc{top:%(dc_top)dpx;height:38px;border:1.5px solid var(--red);background:var(--card);padding:1px 8px;font-size:10.3px;
