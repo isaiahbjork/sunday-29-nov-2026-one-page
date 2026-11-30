@@ -21,12 +21,13 @@ REGIONS = {
     "seasia": ("SE ASIA", "#00796b"),
     "easia": ("E. ASIA", "#b0304f"),
     "casia": ("C. ASIA", "#5d6b2e"),
+    "oce": ("OCEANIA", "#00838f"),
     "nam": ("N. AMERICA", "#37474f"),
     "latam": ("S. AMERICA", "#c2571a"),
     "carib": ("CARIBBEAN", "#d17a00"),
     "world": ("WORLDWIDE", "#555555"),
 }
-REGION_ORDER = ["weur", "eeur", "meast", "nafr", "safr", "sasia", "seasia", "easia", "casia", "nam", "latam", "carib", "world"]
+REGION_ORDER = ["weur", "eeur", "meast", "nafr", "safr", "sasia", "seasia", "easia", "casia", "oce", "nam", "latam", "carib", "world"]
 
 STATS = [
     ("186", "of 350 seats for Spain's right; a majority is 176"),
@@ -72,6 +73,13 @@ CARDS = [
         "body": "“Let's stop here and go to diplomacy,”|he tells Al Jazeera.",
         "src": "Sun 29 Nov · Al Jazeera interview · Ukrinform",
         "scene": "frontline", "pin": (30.5, 50.4, 12, -9), "pinname": "Kyiv",
+    },
+    {
+        "region": "safr", "place": "DR Congo", "field": "Health", "tier": "CONFIRMED", "tag": "6,025 DEAD",
+        "head": "Ebola deaths in Congo's outbreak pass 6,000",
+        "body": "6,025 dead|in the outbreak so far, health officials say.",
+        "src": "Sun 29 Nov · health officials · AFP · Reuters",
+        "scene": "ebola", "pin": (23.6, -2.9, 10, 8), "pinname": "DR Congo",
     },
     {
         "region": "weur", "place": "Bern", "field": "Referendum", "tier": "OFFICIAL", "tag": "54.3% YES",
@@ -124,8 +132,8 @@ CARDS = [
     },
     {
         "region": "weur", "place": "Twickenham, London", "field": "Rugby", "tier": "OFFICIAL", "tag": "FRANCE 40–34",
-        "head": "France beat South Africa in the Nations Championship final",
-        "body": "40–34|at Twickenham in the new tournament's first final.",
+        "head": "France beat South Africa to win rugby's Nations title",
+        "body": "40–34|at Twickenham in the new Nations Championship's first final.",
         "src": "Sun 29 Nov · World Rugby · match reports",
         "scene": "rugby", "pin": (-0.3, 51.5, -12, -9), "pinname": "London",
     },
@@ -135,13 +143,6 @@ CARDS = [
         "body": "39.9%|for Pabel Muñoz in the partial count on Sunday night.",
         "src": "22:00 UTC polls close · CNE partial count",
         "scene": "ecuador", "pin": (-78.5, -0.2, -12, 3), "pinname": "Quito",
-    },
-    {
-        "region": "nam", "place": "Cape Canaveral", "field": "Space", "tier": "OFFICIAL", "tag": "LIFT-OFF 15:47 UTC",
-        "head": "Cygnus cargo ship launches for the space station",
-        "body": "About 5,000 kg|of cargo; capture is due 1 Dec, 07:35 UTC.",
-        "src": "15:47 UTC · NASA · Northrop Grumman",
-        "scene": "rocket", "pin": (-80.6, 28.4, -4, -12), "pinname": "Cape Canaveral",
     },
 ]
 
@@ -175,15 +176,15 @@ ALSO = [
     {"place": "Beijing", "text": "says Taiwan's vote can't stop unification", "src": "TAO", "tier": "OFFICIAL", "region": "easia", "field": "Diplomacy", "at": (116.4, 39.9)},
     {"place": "China", "text": "Long March 6C puts 4 satellites up", "src": "Xinhua", "tier": "REPORTED", "region": "easia", "field": "Space", "at": (112.5, 38.8)},
     {"place": "Tripoli", "text": "Libya recalls its envoy to Ukraine", "src": "AA", "tier": "REPORTED", "region": "nafr", "field": "Diplomacy", "at": (13.2, 32.9)},
-    {"place": "DR Congo", "text": "Ebola deaths pass 6,000 (6,025)", "src": "AFP", "tier": "CONFIRMED", "region": "safr", "field": "Health", "at": (23.6, -2.9)},
     {"place": "Washington", "text": "SpaceX denies Iran used Starlink", "src": "WaPo", "tier": "REPORTED", "region": "nam", "field": "Technology", "at": (-77.0, 38.9)},
+    {"place": "Florida", "text": "Cygnus cargo ship launches for the ISS", "src": "NASA", "tier": "OFFICIAL", "region": "nam", "field": "Space", "at": (-80.6, 28.4)},
     {"place": "United States", "text": "over 6,200 flights delayed", "src": "CNN", "tier": "REPORTED", "region": "nam", "field": "Travel", "at": (-87.6, 41.9)},
     {"place": "Killington", "text": "Shiffrin's 100th slalom podium", "src": "FIS", "tier": "OFFICIAL", "region": "nam", "field": "Skiing", "at": (-72.8, 43.6)},
     {"place": "Santos", "text": "Neymar scores his 500th goal; 3–2 win", "src": "ge", "tier": "CONFIRMED", "region": "latam", "field": "Football", "at": (-46.3, -23.9)},
     {"place": "Haiti", "text": "Bukele warns the gangs", "src": "Europa Press", "tier": "REPORTED", "region": "carib", "field": "Security", "at": (-72.3, 18.5)},
     {"place": "OPEC+", "text": "sets no 2027 quotas; put off to June", "src": "delegates", "tier": "REPORTED", "region": "world", "field": "Energy", "at": None},
     {"place": "Athletics", "text": "dos Santos, M. Russell athletes of year", "src": "World Athletics", "tier": "OFFICIAL", "region": "world", "field": "Athletics", "at": None},
-    {"place": "Cricket", "text": "England beat Australia by 7 runs; T20s 3–1", "src": "ESPNcricinfo", "tier": "OFFICIAL", "region": "world", "field": "Cricket", "at": None},
+    {"place": "Sydney", "text": "England beat Australia by 7 runs; T20s 3–1", "src": "ESPNcricinfo", "tier": "OFFICIAL", "region": "oce", "field": "Cricket", "at": (151.2, -33.9)},
 ]
 
 DATE_CHECK = (

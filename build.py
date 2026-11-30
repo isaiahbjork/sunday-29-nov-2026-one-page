@@ -58,12 +58,14 @@ body{background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Helve
 .num{position:absolute;left:4px;top:4px;width:19px;height:19px;border-radius:50%%;background:var(--ink);color:#fff;
  font-size:10.5px;font-weight:700;line-height:17px;text-align:center;border:1px solid #fff}
 .card>.tier{position:absolute;left:26px;top:6px;font-size:8.4px;line-height:14px;padding:0 5px;border:1px solid #fff}
-.tag{position:absolute;right:0;top:5px;background:var(--ink);color:#fff;font-size:10px;font-weight:700;line-height:16px;
- padding:0 6px;letter-spacing:.4px;white-space:nowrap}
+.tag{position:absolute;right:0;top:4px;background:var(--ink);color:#fff;font-size:12.4px;font-weight:800;
+ line-height:18px;padding:0 6px;letter-spacing:.3px;white-space:nowrap}
+.pic50{position:relative;height:50px}
 .txt{padding:3px 7px 0}
 .kick{height:12px;font-size:8.6px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap;
  overflow:hidden;line-height:12px}
-.h{font-family:Georgia,serif;font-weight:700;font-size:14.2px;line-height:15.6px;margin-top:1px;height:31.2px;overflow:hidden}
+.h{font-family:Georgia,serif;font-weight:700;font-size:15.4px;line-height:16.4px;margin-top:1px;height:32.8px;overflow:hidden;
+ letter-spacing:-.15px}
 .b{font-size:10.6px;line-height:12.6px;margin-top:2px}
 .b b,.why b{color:var(--red)}
 .s{font-size:8.6px;line-height:11px;color:var(--grey);margin-top:2px;white-space:nowrap;overflow:hidden}
@@ -174,8 +176,8 @@ def lead_card(story):
 
 def small_card(story, number, left, top):
     parts = ['<div class="card fit" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx">' % (left, top, CARD_W, CARD_H)]
-    parts.append(scene_svg(story["scene"], CARD_W - 2, 50))
-    parts.append('<div class="num">%d</div>%s<div class="tag">%s</div>' % (number, tier(story["tier"]), esc(story["tag"])))
+    parts.append('<div class="pic50">%s<div class="tag">%s</div></div>' % (scene_svg(story["scene"], CARD_W - 2, 50), esc(story["tag"])))
+    parts.append('<div class="num">%d</div>%s' % (number, tier(story["tier"])))
     parts.append('<div class="txt">%s<div class="h fit">%s</div>' % (kicker(story), esc(story["head"])))
     parts.append('<div class="b">%s</div>' % rich(story["body"]))
     parts.append('<div class="s fit">%s</div></div></div>' % esc(story["src"]))

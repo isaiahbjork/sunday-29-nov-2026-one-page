@@ -285,6 +285,32 @@ def rugby():
     return "".join(out)
 
 
+def _suit(x, y):
+    """A health worker in a white protective suit with a green apron, mask and visor."""
+    return ('<rect x="%s" y="%s" width="9" height="15" rx="3" fill="#f4f6f7" stroke="#9aa5ab" stroke-width=".5"/>'
+            '<circle cx="%s" cy="%s" r="3.600" fill="#f4f6f7" stroke="#9aa5ab" stroke-width=".5"/>'
+            '<rect x="%s" y="%s" width="5" height="2.200" fill="#5ab0d8"/>'
+            '<rect x="%s" y="%s" width="6" height="9" fill="#2e8b57"/>'
+            % (x, y, x + 4.5, y - 3, x + 2, y - 4.2, x + 1.5, y + 3))
+
+
+def ebola():
+    """A field treatment centre: white tents with red crosses, two workers in protective suits."""
+    out = ['<rect width="200" height="56" fill="#cfe3c8"/>']
+    out.append('<rect y="42" width="200" height="14" fill="#b58a5a"/><path d="M0 18q30-8 60 0t70-2 70 3V30H0z" fill="#5f8f4a"/>')
+    for x in (28, 78):
+        out.append('<polygon points="%d,42 %d,24 %d,18 %d,24 %d,42" fill="#fbfbf8" stroke="#a7a79a" stroke-width=".6"/>'
+                   % (x, x + 4, x + 20, x + 36, x + 40))
+        out.append('<rect x="%d" y="27" width="10" height="3" fill="#d0201c"/><rect x="%d" y="23.500" width="3" height="10" fill="#d0201c"/>'
+                   % (x + 15, x + 18.5))
+        out.append('<rect x="%d" y="34" width="8" height="8" fill="#6a6a60"/>' % (x + 16))
+    out.append('<path d="M126 42V22M126 22l-2 3" stroke="#444" stroke-width=".8"/>')
+    out.append(_suit(140, 27) + _suit(156, 28))
+    out.append('<rect x="174" y="34" width="16" height="8" fill="#e7c64a" stroke="#8a7330" stroke-width=".5"/>'
+               '<path d="M176 36h12M176 39h12" stroke="#8a7330" stroke-width=".5"/>')
+    return "".join(out)
+
+
 def medal():
     """A bravery cross on its ribbon beside a beach."""
     out = ['<rect width="200" height="56" fill="#cfe6f5"/><rect y="34" width="200" height="10" fill="#4f9fc9"/><rect y="43" width="200" height="13" fill="#ead9aa"/>']
@@ -352,5 +378,5 @@ SCENES = {
     "ravine": ravine, "currency": currency,
     "spain": spain, "hormuz": hormuz, "frontline": frontline, "swiss": swiss, "gaza": gaza, "miners": miners,
     "sudan": sudan, "capsule": capsule, "rocket": rocket, "tennis": tennis, "grandprix": grandprix, "chess": chess,
-    "rugby": rugby, "ecuador": ecuador, "medal": medal, "storm": storm, "bridge": bridge,
+    "rugby": rugby, "ebola": ebola, "ecuador": ecuador, "medal": medal, "storm": storm, "bridge": bridge,
 }
