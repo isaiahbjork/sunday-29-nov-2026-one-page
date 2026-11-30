@@ -190,7 +190,7 @@ ALSO = [
 DATE_CHECK = (
     "Every story here happened or was first reported on Sun 29 Nov 2026. Left out as other days' news: "
     "<b>Sat 28:</b> Taiwan and Victoria votes · Kunar blast · Myanmar wedding strike · LA quake · Libertadores final · "
-    "Falklands ruling. <b>Mon 30:</b> Duterte trial · Kristersson re-elected · Aleutians M7.4 quake."
+    "Falklands ruling · Bondi bravery award · Mike Love's death. <b>Mon 30:</b> Duterte trial · Kristersson re-elected · Aleutians M7.4 quake."
 )
 
 TIER_KEY = [
